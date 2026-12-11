@@ -258,7 +258,7 @@ def candidates(text, draft):
         tail = re.search(r'[぀-ヿ㐀-鿿豈-﫿]+$', text)
         if tail:
             run = tail.group()
-            for n in range(min(len(run), 6), 0, -1):
+            for n in range(min(len(run), 6), 1, -1):    # 一个字太泛(「脱」能对上一串),至少两个字
                 add(run[-n:])
     return out[:12]
 

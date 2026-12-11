@@ -94,6 +94,8 @@ r = call('hook_complete', text='画一个初音', where='draft')
 assert r['replace'] == 2 and r['items'][0]['label'] == 'hatsune miku', r
 assert call('hook_complete', text='画一个初音', where='chat') == {}
 assert call('hook_complete', text='l', where='draft') == {}                # 一个英文字母不弹
+assert call('hook_complete', text='1girl, 长', where='draft')['items'][0]['label'] == 'long hair'   # 整截一个字可以
+assert call('hook_complete', text='画一个长', where='draft') == {}           # 一串中文末尾的单字不试
 # 颜文字的下划线不换
 r = call('hook_complete', text='^_', where='draft')
 assert r['items'][0]['text'] == '^_^, ', r
