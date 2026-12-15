@@ -4,7 +4,7 @@
   "name": "Tag 补全",
   "version": "1.0.0",
   "author": "storyAura",
-  "description": "在成稿和对话框里补全 Danbooru 通用标签、角色和画师,中文、英文、别名都能唤出",
+  "description": "在成稿里补全 Danbooru 通用标签、角色和画师,中文、英文、别名都能唤出",
   "homepage": "https://github.com/storyAura/Penna-TagComplete",
   "minPenna": "1.0.5",
 
@@ -22,7 +22,6 @@
     { "key": "min_count", "label": { "zh": "至少有几张图", "zh-Hant": "至少有幾張圖", "en": "Minimum post count" }, "type": "number", "min": 0, "max": 10000, "default": 10 },
 
     { "key": "in_draft", "label": { "zh": "在成稿里补全", "zh-Hant": "在成稿裡補全", "en": "Complete in the draft" }, "type": "bool", "default": true },
-    { "key": "in_chat", "label": { "zh": "在对话框里补全", "zh-Hant": "在對話框裡補全", "en": "Complete in the chat box" }, "type": "bool", "default": true },
 
     { "key": "spaces", "label": { "zh": "下划线写成空格", "zh-Hant": "底線寫成空格", "en": "Underscores as spaces" }, "type": "bool", "default": true },
     { "key": "escape", "label": { "zh": "括号前加 \\", "zh-Hant": "括號前加 \\", "en": "Escape brackets with \\" }, "type": "bool", "default": true },

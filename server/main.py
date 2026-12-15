@@ -282,7 +282,7 @@ KIND = {'character': ('角色', 'character', '角色'), 'artist': ('画师', 'ar
 
 def hook_complete(text='', where='', settings=None, **_):
     s = settings if isinstance(settings, dict) else env_settings()
-    if where == 'chat' and not on(s, 'in_chat', True) or where == 'draft' and not on(s, 'in_draft', True):
+    if where == 'draft' and not on(s, 'in_draft', True):
         return {}
     st = store(s)
     for c in candidates(text or '', where != 'chat'):
@@ -311,7 +311,7 @@ def hook_backend_status(settings=None, **_):
 
 
 TOOLS = {
-    'hook_complete': (hook_complete, '成稿和对话框里的补全(Penna 调用,Agent 看不到)。', {
+    'hook_complete': (hook_complete, '成稿里的补全(Penna 调用,Agent 看不到)。', {
         'text': {'type': 'string'}, 'where': {'type': 'string'}, 'settings': {'type': 'object'},
     }),
     'hook_backend_status': (hook_backend_status, '插件卡片「检测」:每类数据下好、读好没有(Penna 调用)。', {

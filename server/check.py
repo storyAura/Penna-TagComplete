@@ -101,15 +101,13 @@ r = call('hook_complete', text='^_', where='draft')
 assert r['items'][0]['text'] == '^_^, ', r
 p.kill()
 
-# 写法都照设置:不换空格、不转义、不接逗号;画师带前缀;对话框里关掉
+# 写法都照设置:不换空格、不转义、不接逗号;画师带前缀
 p, call, items, _ = run({'general': False, 'character': True, 'artist': True, 'min_count': 0,
-                         'spaces': False, 'escape': False, 'comma': False, 'artist_prefix': 'artist:',
-                         'in_chat': False})
+                         'spaces': False, 'escape': False, 'comma': False, 'artist_prefix': 'artist:'})
 assert [i['text'] for i in items] == ['角色 2 条', '画师 1 条'], items
 assert call('hook_complete', text='longc', where='draft')['items'][0]['text'] == 'longcat_(meme)'
 r = call('hook_complete', text='wl', where='draft')
 assert r['items'][0]['text'] == 'artist:wlop' and r['items'][0]['hint'] == '画师', r
-assert call('hook_complete', text='wl', where='chat') == {}
 p.kill()
 
 # 转义打开时括号前加 \
