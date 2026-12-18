@@ -2,7 +2,7 @@
   "apiVersion": 1,
   "id": "tag-complete",
   "name": "Tag 补全",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "storyAura",
   "description": "在成稿里补全 Danbooru 通用标签、角色和画师,中文、英文、别名都能唤出",
   "homepage": "https://github.com/storyAura/Penna-TagComplete",
