@@ -14,7 +14,7 @@ A plugin for [Penna](https://github.com/storyAura/Penna): completes Danbooru gen
 
 ## Install
 
-1. In Penna, open Settings → Experimental → Plugins.
+1. In Penna, open Settings → Plugins.
 2. Install from GitHub with this repository's address, install the zip from the Release, or drop the folder in.
 3. Tick the sources you want on the plugin card; the data downloads automatically. Press Check to see progress.
 
